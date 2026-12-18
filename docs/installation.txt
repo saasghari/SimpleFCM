@@ -1,0 +1,5 @@
+install SimpleFCM package from local system:
+	>pip install F:\Projects\Trajectory\implement\SimpleFCM\SimpleFCM
+
+install SimpleFCM package from GitHub:
+	>pip install git+https://github.com/saasghari/SimpleFCM.git
